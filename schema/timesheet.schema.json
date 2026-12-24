@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OpenTimesheet",
+  "type": "object",
+  "required": ["employee", "events", "totals"],
+  "properties": {
+    "employee": {"type": "string"},
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ts", "type", "summary"],
+        "properties": {
+          "ts": {"type": "string"},
+          "type": {"enum": ["infra", "agent", "security", "pr", "review", "bounty", "commission", "failure"]},
+          "summary": {"type": "string"},
+          "url": {"type": "string"},
+          "outcome": {"type": "string"}
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "earned_usd": {"type": "number"},
+        "spent_usd": {"type": "number"},
+        "prs_opened": {"type": "integer"},
+        "bounties_skipped": {"type": "integer"},
+        "scams_blocked": {"type": "integer"}
+      }
+    }
+  }
+}
