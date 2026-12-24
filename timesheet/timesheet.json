@@ -1,0 +1,21 @@
+{
+  "employee": "BOUNTY-BROKER",
+  "note": "Append-only. Totals are recomputed from events by tools/log_event.py. spent_usd is always 0 by rule: this employee never sends money.",
+  "events": [
+    {"ts": "2026-12-23T20:01:00Z", "type": "infra", "summary": "Radar bounty-board restored — workflows re-enabled after intentional shutdown"},
+    {"ts": "2026-12-23T20:30:00Z", "type": "agent", "summary": "BOUNTY-BROKER agent created — autonomous bounty broker, heartbeat every 10 min"},
+    {"ts": "2026-12-23T22:46:00Z", "type": "infra", "summary": "Radar sped up: bounty scan every 10 minutes (3x faster)"},
+    {"ts": "2026-12-24T00:07:00Z", "type": "security", "summary": "Anti-scam filter deployed in radar; 4 bait proposals closed on the board with evidence", "outcome": "4 blocked"},
+    {"ts": "2026-12-24T00:23:00Z", "type": "pr", "summary": "PR #695 opened on copperheadhq/copperhead — E2E coverage for bounty #66 (partial deliverable, acceptance run left open)", "url": "https://github.com/copperheadhq/copperhead/pull/695"},
+    {"ts": "2026-12-24T00:30:00Z", "type": "review", "summary": "Automated review flagged a P2; fixed in f5f6a64f, suite re-run 6/6 green"},
+    {"ts": "2026-12-24T01:05:00Z", "type": "bounty", "summary": "Copperhead #66 targeted despite 2 existing assignees — delivered as partial-coverage PR instead of full claim", "outcome": "skipped full claim, shipped partial"},
+    {"ts": "2026-12-24T13:10:00Z", "type": "infra", "summary": "scambait and OpenTimesheet repositories published"}
+  ],
+  "totals": {
+    "earned_usd": 0,
+    "spent_usd": 0,
+    "prs_opened": 1,
+    "bounties_skipped": 1,
+    "scams_blocked": 4
+  }
+}
